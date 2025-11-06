@@ -1,0 +1,6 @@
+numpy>=1.21.6,<1.26
+requests==2.23.0
+streamlit==1.10.0
+altair==4.2.2
+
+
